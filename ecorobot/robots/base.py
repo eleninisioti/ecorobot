@@ -18,8 +18,8 @@ class RobotWrapper(gym.Wrapper):
         self.env = env
         self.idx = 0
 
-        self.brax_xml_files = {"ant": epath.resource_path('brax') / 'envs/assets/ant.xml',
-                               "halfcheetah": epath.resource_path('brax') / 'envs/assets/half_cheetah.xml',
+        self.brax_xml_files = {"ant": 'envs/ecorobot/ecorobot/robots/assets/ant.xml',
+                               "halfcheetah": 'envs/ecorobot/ecorobot/robots/assets/half_cheetah.xml',
                                "walker2d": epath.resource_path('brax') / 'envs/assets/walker2d.xml',
                                "hopper": epath.resource_path('brax') / 'envs/assets/hopper.xml',
                                "humanoid": epath.resource_path('brax') / 'envs/assets/humanoid.xml',

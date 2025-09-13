@@ -38,7 +38,7 @@ def play(task,robot_type):
 
 if __name__ == "__main__":
 
-    play(task="locomotion", robot_type="halfcheetah")
+    play(task="stepping_stones_maze", robot_type="halfcheetah")
     
 
 
@@ -46,3 +46,4 @@ if __name__ == "__main__":
 
 
 
+e
